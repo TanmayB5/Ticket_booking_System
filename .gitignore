@@ -1,0 +1,7 @@
+.gradle/
+build/
+*.class
+.env
+.idea/
+.vscode/
+gradle-*-bin.zip
